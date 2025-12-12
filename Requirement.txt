@@ -1,0 +1,23 @@
+# Core ML Libraries
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.2.2
+xgboost==2.0.3
+
+# Experiment Tracking
+mlflow==2.11.1
+
+# Serialization
+joblib==1.4.2
+
+# Web App Framework
+streamlit==1.36.0
+
+# Visualization (optional for EDA)
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Utilities
+protobuf==4.25.3
+pyyaml==6.0.1
+packaging==24.0
